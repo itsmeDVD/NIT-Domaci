@@ -1,0 +1,107 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image:
+    url(pozadina.jpeg);
+}
+
+.zeleni-btn{
+    background-color: green;
+    border: solid black;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-left: 50px;
+}
+
+.zuti-btn{
+    background-color: yellow;
+    color: red;
+    margin-left: 60px;
+    margin-top: 10px;
+    margin-left: 693px;
+    width: 75px;
+    height: 35px;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.o-meni{
+    background-color: red;
+    text-align: center;
+    color: yellow;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.prvi{
+    background-color: yellowgreen;
+    font-weight: 100;
+    color: blueviolet;
+    text-align: center;
+}
+
+.novi-pazar{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 800;
+    color: #12a7d8;
+    font-size: 30px;
+    border: 5px double #fff;
+    background-color: black;
+    border-radius: 40px;
+    padding-left: 20px;
+    margin-top: 20px;
+    padding: 35px;
+    padding-left: px;
+}
+
+input{
+    background-color: #f3f2b7;
+}
+
+.login{
+    margin-left: 650px;
+}
+
+.yt-video{
+    margin-left: 475px;
+    width: 500px;
+    height: 300px;
+}
+
+table{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+th{
+    border: 2px solid #fff;
+    width: 120px;
+    height: 55px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 22px;
+    background-color: #f62222;
+    border-radius: 10px;
+}
+
+td{
+    border: 2px solid #fff;
+    text-align: center;
+    height: 70px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    background-color: #dc6d6d;
+    border-radius: 10px;
+}
+
+.border{
+    border-bottom: 1px solid black;
+    margin-bottom: 10px;
+    width: 100px;
+}
+
+
+

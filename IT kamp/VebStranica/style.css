@@ -1,0 +1,659 @@
+@font-face {
+    font-family: "Poppins-Bold";
+    src: url(Poppins-Bold.ttf);
+}
+
+@font-face {
+    font-family: "Poppins-Regular";
+    src: url(Poppins-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Poppins-SemiBold";
+    src: url(Poppins-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: "Poppins-Medium";
+    src: url(Poppins-Medium.ttf);
+}
+
+@font-face {
+    font-family: "Poppins-Light";
+    src: url(Poppins-Light.ttf);
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #3F6D69;
+    align-items: center;
+}
+
+.broj{
+    font-size: 18px;
+    display: flex;
+    color: #fff;
+    align-items: center;
+    margin-left: 200px;
+    padding: 5px;
+}
+
+.broj p{
+    margin-left: 10px;
+    font-family: 'Poppins-Regular';
+}
+
+.broj img{
+    width: 40px;
+    height: 40px;
+}
+
+.social{
+    display: flex;
+    color: #fff;
+    margin-right: 200px;
+    font-size: 18px;
+    align-items: center;
+}
+
+.social img{
+    width: 40px;
+    height: 40px;
+}
+
+.social p{
+    margin-right: 5px;
+    font-family: 'Poppins-Bold';
+}
+
+.lista1{
+    display: flex;
+    margin-right: 185px;
+    align-items: center;
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+ul li a{
+    margin: 11px;
+    text-decoration: none;
+    color: #3F6D69;
+    font-family: 'Poppins-Bold';
+}
+ul li{
+    list-style: none;
+}
+
+.logo1{
+    width: 76px;
+    height: 71px;
+    margin-left:210px;
+    margin-top: -5px;
+}
+
+.main-home img{
+    width: 1500px;
+    height: 744px;
+}
+
+.layer img{
+    width: 1520px;
+    height: 744px;
+    position: absolute;
+    top: 180px;  
+}
+
+.home{
+    margin-top: 25px;
+}
+
+.home-text{
+    position: absolute;
+    top: 330px;
+    left: 230px;
+    font-size: 60px;
+    letter-spacing: 3px;
+    color: #fff;
+    font-family: 'Poppins-SemiBold';
+}
+
+.highlight{
+    background-color: #427D78D6;
+    color: #fff;
+    font-family: 'Poppins-Bold';
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.home-text2{
+    position: absolute;
+    bottom: 90px;
+    left: 230px;
+    color: #fff;
+    font-family: 'Poppins-Medium';
+    font-size: 20px;
+}
+
+.about-dugme{
+    position: absolute;
+    bottom: 30px;
+    left: 230px;
+}
+
+.about-dugme button{
+    width: 170px;
+    height: 50px;
+    background-color: #fff;
+    color: #3F6D69;
+    font-family: 'Poppins-Light';
+    font-size: 22px;
+    border: 0px;
+    border-radius: 5px;
+}
+
+.about-us{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 40px;
+    margin-top: 80px;
+}
+
+.about-tekst{
+    margin-left: 100px;
+}
+
+.about-us .naslov{
+    font-family: 'Poppins-Bold';
+    font-size: 64px;
+    letter-spacing: 1px;
+    color: #3F6D69;
+}
+
+.more-button{
+    width: 120px;
+    height: 49px;
+    font-size: 25px;
+    font-family: 'Poppins-Light';
+    color: #fff;
+    background-color: #3F6D69;
+    border: 0px;
+    border-radius: 5px;
+    margin-top: 40px;
+}
+
+.about-us p{
+    font-family: 'Poppins-Light';
+    font-size: 27px;
+    color: #3F6D69;
+}
+
+.slike{
+    margin-right: 100px;
+    margin-top: 100px;
+}
+
+.par1{
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.par2{
+    display: flex;
+}
+
+.par1 .exhibition{
+    width: 335px;
+    height: 275px;
+    margin-right: 35px;
+    margin-top: 65px;
+    object-fit: cover;
+}
+
+.par1 .shoppingcentre{
+    object-fit: cover;
+    width: 244px;
+    height: 342px;
+}
+
+.par2 .bicycle{
+    object-fit: cover;
+    width: 181px;
+    height: 263px;
+}
+
+.par2 .pavement{
+    width: 398px;
+    height: 228px;
+    object-fit: cover;
+    margin-left: 35px;
+}
+
+.our-products{
+    display: flex;
+    justify-content: center;
+}
+
+.our-products2{
+    display: flex;
+    justify-content: center;
+}
+
+.naslov2{
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 80px;
+    font-size: 64px;
+    font-family: 'Poppins-Bold';
+    color: #3F6D69;
+}
+
+.bathroom{
+    width: 375px;
+    height: 315px;
+    object-fit: cover;
+    position: absolute;
+    left: 198px;
+}
+
+.stairs{
+    width: 375px;
+    height: 315px;
+    object-fit: cover;
+    position: absolute;
+    right: 198px;
+}
+.bathroom2{
+    width: 375px;
+    height: 315px;
+    object-fit: cover;
+    position: absolute;
+    top: 2285px;
+}
+
+.prod{
+    font-size: 33px;
+    font-family: 'Poppins-Bold';
+    color: #3F6D69;
+    margin-left: 30px;
+}
+
+.high-b{
+    font-size: 33px;
+    font-family: 'Poppins-Bold';
+    color: #3F6D69;
+}
+
+.semi-f{
+    font-size: 33px;
+    font-family: 'Poppins-Bold';
+    color: #3F6D69;
+}
+
+.prod2{
+    font-size: 20px;
+    font-family: 'Poppins-Regular';
+    color: #3F6D69;
+}
+
+.high-b2{
+    font-size: 20px;
+    font-family: 'Poppins-Regular';
+    color: #3F6D69;
+}
+
+.semi-f2{
+    font-size: 20px;
+    font-family: 'Poppins-Regular';
+    color: #3F6D69;
+}
+
+.products2{
+    margin-right: 500px;
+    margin-top: 100px;
+}
+
+.products3{
+    margin-top: 80px;
+}
+
+.more-button2{
+    width: 120px;
+    height: 49px;
+    font-size: 25px;
+    font-family: 'Poppins-Light';
+    color: #fff;
+    background-color: #3F6D69;
+    border: 0px;
+    border-radius: 5px;
+    margin-top: 80px;
+    margin-left: 700px;
+}
+
+
+.naslov3{
+    font-family: 'Poppins-Bold';
+    font-size: 64px;
+    color: #3F6D69;
+    text-align: center;
+    margin-top: 200px;
+}
+
+.naslov4{
+    font-family: 'Poppins-Light';
+    font-size: 36px;
+    color: #3F6D69;
+    text-align: center;
+    margin-top: -50px;
+}
+
+.naslov4{
+    margin-bottom: 80px;
+}
+
+.slike2{
+    display: flex;
+    justify-content: center;
+}
+
+.zgrada{
+    object-fit: cover;
+    width: 375px;
+    height: 315px;
+    margin-right: 40px;
+}
+
+.zgrada2{
+    object-fit: cover;
+    width: 375px;
+    height: 315px;
+    margin-right: 40px;
+}
+
+.blokovi{
+    object-fit: cover;
+    width: 375px;
+    height: 315px;
+}
+
+.opisi{
+    display: flex;
+    font-family: 'Poppins-Light';
+    font-size: 16px;
+    color: #3F6D69;
+}
+
+.opis1{
+    margin-left: 155px;
+}
+
+.opis2{
+    margin-left: 170px;
+}
+
+.opis3{
+    margin-left: 197px;
+}
+
+.opisi span{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.opisi2{
+    display: flex;
+}
+
+.naslovi{
+    font-family: 'Poppins-Bold';
+    font-size: 36px;
+    color: #3F6D69;
+    margin-top: -1px;
+}
+
+.tekstovi{
+    font-family: 'Poppins-Light';
+    font-size: 27px;
+    color: #3F6D69;
+}
+
+.lorem1{
+    margin-left: 155px;
+}
+
+.lorem2{
+    margin-left: 60px;
+}
+
+.lorem3{
+    margin-left: 60px;
+}
+
+.read-more button{
+    font-size: 25px;
+    font-family: 'Poppins-Light';
+    color: #fff;
+    background-color: #3F6D69;
+    border: 0px;
+    border-radius: 5px;
+    width: 170px;
+    height: 50px;
+}
+
+.more1{
+    margin-left: 155px;
+}
+
+.more2{
+    margin-left: 245px;
+}
+
+.more3{
+    margin-left: 245px;
+}
+
+.buttons{
+    margin-top: 30px;
+}
+
+.naslov5{
+    font-size: 48px;
+    font-family: 'Poppins-Regular';
+    color: #3F6D69;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.kvadrat{
+    width: 100%;
+    height: 400px;
+    background-color: #3F6D69;
+    margin-top: 90px;
+    position: relative;
+    display: flex;
+}
+
+.pravougaonik{
+    width: 100%;
+    height: 350px;
+    background-color: #3F6D69;
+    position: relative;
+    margin-top: -50px;
+}
+
+.lokacija1{
+    width: 300px;
+    height: 300px;
+    background-color: #fff;
+    position: absolute;
+    left: 100px;
+}
+
+.lokacija2, .lokacija3{
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background-color: #fff;
+    left: 500px;  
+}
+
+.lokacija3{
+    left: 1130px;
+}
+
+.lokacija1, .lokacija2, .lokacija3{
+    top: 30px;
+}
+
+.lokacija2{
+    left: 620px;
+}
+
+.naslovi2{
+    font-family: 'Poppins-SemiBold';
+    font-size: 25px;
+    color: #3F6D69;
+    padding-left: 30px;
+}
+
+.tekst2{
+    font-family: 'Poppins-Light';
+    font-size: 25px;
+    color: #000000;
+    padding-left: 30px;
+}
+
+.pravougaonik p{
+    text-align: center;
+    font-size: 45px;
+    font-family: 'Poppins-SemiBold';
+    color: #fff;
+    padding-top: 80px;
+    padding-bottom: 40px;
+}
+
+.sign-up{
+    display: flex;
+    justify-content: center;
+}
+.sign-up form input{
+    width: 260px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid #fff;
+    font-family: 'Poppins-SemiBold';
+    font-size: 25px;
+    padding-left: 10px;
+}
+
+.sign-up form button{
+    width: 130px;
+    height: 44px;
+    background-color: #fff;
+    border: 0px;
+    font-family: 'Poppins-SemiBold';
+    font-size: 25px;
+    color: #3F6D69;
+}
+
+::placeholder{
+    color: #D4D1D1;
+}
+
+.footer{
+    height: 400px;
+    background-color: #3F3F3F;
+    position: relative;
+}
+
+.footer2{
+    
+    display: flex;
+    align-items: center;
+}
+
+.logo2{
+    position: absolute;
+    top: 140px;
+    left: 100px;
+    width: 100px;
+}
+
+.footer .contact{
+    margin-left: 280px;
+   
+}
+
+.footer .contact li{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px; 
+}
+
+.footer ul img{
+    width: 40px;
+    
+}
+
+.contact-header{
+    font-family: 'Poppins-SemiBold';
+    font-size: 25px;
+    color: #fff;
+    padding-bottom: 10px;
+}
+
+ul span{
+    font-family: 'Poppins-Regular';
+    font-size: 24px;
+    color: #fff;
+    margin-left: 5px;
+}
+
+.social-media-header, .social-media-footer{
+    font-family: 'Poppins-SemiBold';
+    font-size: 25px;
+    color: #fff;
+}
+
+.social-media-header{
+    margin-bottom: 50px;
+}
+
+.social-media{
+    margin-left: 100px;
+}
+
+.social-media li img{
+    width: 50px;
+    margin-bottom: 40px;
+}
+
+.our-links{
+    margin-top: 45px;
+    margin-left: 120px;
+}
+
+.our-links li{
+    font-size: 25px;
+    font-family: 'Poppins-Regular';
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+.copyright{
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Poppins-Regular';
+    font-size: 15px;
+    color: #fff;
+}

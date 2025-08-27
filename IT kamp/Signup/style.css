@@ -1,0 +1,57 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(pozadina3.jpeg);
+}
+
+.login{
+    margin-left: 600px;
+    margin-top: 150px;
+    border: solid 1px black;
+    width: 300px;
+    border-radius: 10px;
+    padding-bottom: 30px;
+    padding-left: 20px;
+    background-color: #fff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+input[type="text"], [type="password"]{
+    height: 30px;
+    width: 250px;
+    padding-left: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.check{
+    margin-top: 5px;
+}
+
+.dugme{
+    margin-bottom: 10px;
+    width: 271px;
+    height: 35px;
+    background-color: rgb(39, 231, 129);
+    color: #fff;
+    border: 0px;
+}
+
+.cancel-dugme{
+    margin-top: 20px;
+    width: 80px;
+    height: 30px;
+    background-color: red;
+    color: #fff;
+    border: 0px;
+}
+
+/* h1{
+    text-align: center;
+} */
+
+.signup{
+    font-size: 15px;
+    margin-left: 40px;
+    margin-top: 30px;
+    margin-bottom: -5px;
+}

@@ -1,0 +1,134 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    height: 50px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.my-site{
+    color: #fff;
+    margin-left: 15px;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.welcome{
+    background-image: linear-gradient(to bottom right, #ff6614, #ff9718);
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.welcome p{
+    text-align: center;
+}
+
+.p1{
+    padding-top: 30px;
+    font-size: 30px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.p2{
+    color: #fff;
+}
+
+.body-items{
+    display: flex;
+    justify-content: space-around;
+}
+
+.body-text{
+    margin-top: 150px;
+    margin-left: 100px;
+}
+
+.slike{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 350px;
+    margin-top: 40px;
+}
+
+.slika1{
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+
+.slika2{
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+
+.slika1:hover{
+    transform: scale(1.05);
+}
+
+.slika2:hover{
+    transform: scale(1.05);
+}
+
+.footer{
+    height: 50px;
+    background-color: black;
+    margin-top: 50px;
+}
+
+.footer p{
+    color: #fff;
+    text-align: center;
+    padding-top: 15px;
+    width: 100%;
+}
+
+@media (max-width:600px) {
+    .header{
+        height: 100px;
+    }
+
+    ul{
+        display: block;
+        margin-right: 100px;
+    }
+
+    .body-items{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+  .slike{
+    margin: 0;
+  }
+
+    .body-text{
+        text-align: center;
+        margin: 0;
+    }
+}
