@@ -29,8 +29,10 @@ let productsContainer = document.getElementById('productsContainer');
 let searchInput = document.getElementById('searchInput');
 let cartItems = document.getElementById('cartItems');
 let total = document.getElementById('total');
+let itemsInCart = document.getElementById('itemsInCart');
 
 let counter = 0;
+let itemCounter = 0;
 
 let render = list => {
     list.forEach(p => {
@@ -76,9 +78,15 @@ function addToCart(p) {
     item.remove();
     counter -= p.price;
     total.textContent = counter;
+    itemCounter--;
+    itemsInCart.textContent = itemCounter;
+
   })
 
   item.textContent = `${p.name}`;
+
+  itemCounter++;
+  itemsInCart.textContent = itemCounter;
 
   counter += p.price;
   total.textContent = counter;
